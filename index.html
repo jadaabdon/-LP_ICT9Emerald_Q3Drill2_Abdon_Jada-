@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Basic Calculator version 2.0</title>
+<style>
+body {
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+background-color: #d6bddc;
+}
+
+.calculator {
+width: 400px;
+margin: 100px auto;
+background: #be9aca;
+padding: 25px;
+border-radius: 10px;
+color: white;
+text-align: center;
+}
+
+h1 {
+background: #f5e7f7;
+padding: 10px;
+border-radius: 20px;
+margin-bottom: 25px;
+}
+
+input {
+width: 90%;
+padding: 10px;
+margin: 10px 0;
+border-radius: 5px;
+border: none;
+font-size: 16px;
+}
+
+button {
+margin-top: 15px;
+padding: 10px 20px;
+font-size: 15px;
+border: none;
+border-radius: 10px;
+background-color: #ffffff;
+cursor: pointer;
+}
+
+button:hover {
+background-color: #ffffff;
+}
+</style>
+</head>
+<body>
+
+<div class="calculator">
+<h1>Basic Calculator version 2.0</h1>
+
+<p>Enter 1st Number:</p>
+<input type="number" id="num1" placeholder="input any number 0 to 100">
+
+<p>Enter 2nd Number:</p>
+<input type="number" id="num2" placeholder="input any decimal number from 0 to 100">
+
+<button onclick="subtractNumbers()">Display</button>
+</div>
+
+<script>
+function subtractNumbers() {
+let number1 = parseFloat(document.getElementById("num1").value);
+let number2 = parseFloat(document.getElementById("num2").value);
+
+if (isNaN(number1) || isNaN(number2)) {
+alert("Please enter both numbers.");
+return;
+}
+
+let result = number1 - number2;
+
+alert("The difference of two numbers is : " + result);
+}
+</script>
+
+</body>
+</html>
